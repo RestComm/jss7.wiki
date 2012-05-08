@@ -1,0 +1,15 @@
+#Getting error java.lang.UnsupportedOperationException: libsctp.so.1: cannot open when trying to start SCTP
+
+= Introduction =
+
+jSS7 uses Mobicents SCTP library which leverages the SCTP API of JDK 7. JDK 7 uses the sctp native library of underlyiing OS. If scto library is not installed you will get above error 
+
+
+= Details =
+
+
+
+Add your content here.  Format your content with:
+  * Text in *bold* or _italic_
+  * Headings, paragraphs, and lists
+  * Automatic links to other wiki pages
