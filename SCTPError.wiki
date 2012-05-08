@@ -19,14 +19,14 @@ Solaris ships with native support for SCTP since Soalris 10. So if you are runni
 *Running a simple SCTP application*
 
 To ensure that you have a correctly configured machine and JDK, try compiling and running the following application:
-
+{{{
     public class TestSCTP
     {
         public static void main(String[] args) throws Exception {
             com.sun.nio.sctp.SctpChannel sc = com.sun.nio.sctp.SctpChannel.open();
         }
     }
-
+}}}
 
     $ jdk1.7.0/bin/javac TestSCTP.java
 
