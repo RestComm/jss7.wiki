@@ -26,7 +26,10 @@ To ensure that you have a correctly configured machine and JDK, try compiling an
             com.sun.nio.sctp.SctpChannel sc = com.sun.nio.sctp.SctpChannel.open();
         }
     }
+
+
     $ jdk1.7.0/bin/javac TestSCTP.java
     $ jdk1.7.0/bin/java TestSCTP
     
+
 If it compiles and runs without any errors, then congratulations you have a correctly configured machine and JDK. You can now start writing applications that use the SCTP API.
