@@ -14,4 +14,7 @@ For *Commercial Support* please refer to our [http://telestax.com/services/ Tele
 The latest release of Mobicents SS7 is 2.0.0.FINAL and recommended one. Browse all files [https://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/ Mobicents jSS7 here]
 
 || *Name* || *Description* || *Size* || *Released* || *License* || *Download link* || *Notes* ||
-|| 2.0.0.BETA1 || Beta Release || 17.1MB || 7 June 2012 || LGPL || [https://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/2.0.0.BETA1/ Download] || [https://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/2.0.0.BETA1/ Notes] ||
+|| 2.0.0.BETA1 || Beta Release || 17.1MB || 7 June 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/2.0.0.BETA1/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/2.0.0.BETA1/ Notes] ||
+|| 1.0.0.FINAL || Final Release || 13.3MB || 1 April 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/1.0.0.FINAL/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/1.0.0.FINAL/ Notes] ||
+|| 1.0.0.CR4 || Candidate Release || 7.9MB || 25 March 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/1.0.0.CR4/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/1.0.0.CR4/ Notes] ||
+|| 1.0.0.CR3 || Candidate Release || 7.9MB || 1 Feb 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/1.0.0.CR3/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/1.0.0.CR3/ Notes] ||
