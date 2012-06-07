@@ -11,4 +11,7 @@ For *Commercial Support* please refer to our [http://telestax.com/services/ Tele
 
 =Downloads=
 
-[https://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/ Mobicents jSS7 Downloads]
+The latest release of Mobicents SS7 is 2.0.0.FINAL and recommended one. Browse all files [https://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/ Mobicents jSS7 here]
+
+|| *Name* || *Description* || *Size* || *Released* || *License* || *Download link* || *Notes* ||
+|| 2.0.0.BETA1 || Beta Release || 17.1MB || 7 June 2012 || LGPL || [https://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/2.0.0.BETA1/ Download] || [https://sourceforge.net/projects/mobicents/files/Mobicents%20Protocols%20Suite/2.0.0.BETA1/ Notes] ||
