@@ -5,6 +5,7 @@ It is assumed that you have two Servers (each fitted with Dialogic card) connect
 It is recommended to understand Dialogic's MTU/MTR before proceeding further. Please download the MTU/MTR guide from [http://www.dialogic.com/manuals/ss7/cd/GenericInfo/GeneralDocumentation/U30SSS03-MTU-MTR-UG.pdf http://www.dialogic.com/manuals/ss7/cd/GenericInfo/GeneralDocumentation/U30SSS03-MTU-MTR-UG.pdf]
 
 The SS7 layers involved and the two applications are shown below
+
 http://wiki.jss7.googlecode.com/git/images/DialogicBoards-Mobi.jpg
 
 
