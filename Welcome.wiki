@@ -1,5 +1,9 @@
 Mobicents provides a open source software solution implementing MTP2,3, ISUP, SCCP, TCAP, CAMEL, MAP, INAP protocols for a dedicated equipment and also M3UA (SIGTRAN) over IP.  It is the first and only open source SS7 stack completely on Java. 
 
+Below diagram explains protocols that are already implemented in jSS7, in progress and planed to be implemented
+
+http://wiki.jss7.googlecode.com/git/images/MobicentsjSS7Layers.jpg
+
 == Supported equipment ==
 
 The Mobicents SS7 implementation supports following TDM equipment:
