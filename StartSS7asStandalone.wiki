@@ -1,10 +1,11 @@
 #summary Start jSS7 as standalone
 
-Mobicents jSS7 can be started as standalone Java Project without any dependency on JBoss, Mobicents JSLEE or any other container.
+Below wiki exaplins how Mobicents jSS7 can be started as standalone Java Project without any dependency on JBoss, Mobicents JSLEE or any other container. It also gives some details of how jSS7 layers can be configured.
 
 === jSS7 configuration and startup ===
 
 jSS7 is layers of SS7 protocols knitted together. The regular way of initializing jSS7 is to build each of the protocols, configure individually, start and tie together.
+
 
 === Building SCTP ===
 
@@ -33,12 +34,14 @@ Once you know SCTP layer is configured and started, next step is add the {{{Asso
   * For client side : {{{sctpManagement.addAssociation(CLIENT_IP, CLIENT_PORT, SERVER_IP, SERVER_PORT, CLIENT_ASSOCIATION_NAME, ipChannelType, null);}}}
   * For server side : {{{sctpManagement.addServerAssociation(CLIENT_IP, CLIENT_PORT, SERVER_NAME, SERVER_ASSOCIATION_NAME, ipChannelType);}}}
 
-Before adding server side association the server should also be defined and also started
+Before adding server side association the server should also be defined and started
 {{{
 	sctpManagement.addServer(SERVER_NAME, SERVER_IP, SERVER_PORT, ipChannelType, null);
 	sctpManagement.addServerAssociation(CLIENT_IP, CLIENT_PORT, SERVER_NAME, SERVER_ASSOCIATION_NAME, ipChannelType);
 	sctpManagement.startServer(SERVER_NAME);
 }}}
+
+Note : You should never start the {{{Association}}} programatically. {{{Association}}} will be started automatically when layer above it M3UA's {{{Asp}}} is started.
 
 This completes the SCTP configuration and start-up
 
@@ -75,6 +78,85 @@ Below is example of IPSP peer acting as client
 		clientM3UAMgmt.addRoute(SERVET_SPC, -1, -1, "AS1");
 }}}
 
+This completes the M3UA configuration and start-up. Once M3UA is configured depending on whether you are trying to build voice application that depends on ISUP or advanced network features such as those offered by supplementary services that depends on MAP, you would configure ISUP or SCCP
+
+
+=== Building SCCP ===
+Configuring the SCCP layer follows exactly same architecture of persisting configuration in xml file.
+
+{{{
+		org.mobicents.protocols.ss7.sccp.SccpStack sccpStack = null;
+
+		this.sccpStack = new SccpStackImpl("MapLoadClientSccpStack");
+		this.sccpStack.setMtp3UserPart(1, this.clientM3UAMgmt);
+		this.sccpStack.start();
+}}}
+
+Before starting SCCP stack all it needs to know is underlying MTP3 layer. Above sections explained building SCTP and M3UA, however if you are using Dialogic boards or dahdi based boards (Diguim/Sangoma), you need to build and configure respective MTP3 layers depending on hardware used and set those in SCCP Stack {{{this.sccpStack.setMtp3UserPart(1, this.clientM3UAMgmt);}}}. 
+
+One of the best features of jSS7 is it supports multiple MTP3 layers and hence you can have combination of many MTP3 layers (each of different or same type like M3UA, Dialogic and Dahid; all used at same time )  
+
+Once SCCP stack is started, it should be configured for local and remote signaling point-code, network indicator, remote sub system number and routing rules.
+
+{{{
+		RemoteSignalingPointCode rspc = new RemoteSignalingPointCode(SERVET_SPC, 0, 0);
+		RemoteSubSystem rss = new RemoteSubSystem(SERVET_SPC, SSN, 0, false);
+		this.sccpStack.getSccpResource().addRemoteSpc(0, rspc);
+		this.sccpStack.getSccpResource().addRemoteSsn(0, rss);
+
+		Mtp3ServiceAccessPoint sap = new Mtp3ServiceAccessPoint(1, CLIENT_SPC, NETWORK_INDICATOR);
+		Mtp3Destination dest = new Mtp3Destination(SERVET_SPC, SERVET_SPC, 0, 255, 255);
+		this.sccpStack.getRouter().addMtp3ServiceAccessPoint(1, sap);
+		this.sccpStack.getRouter().addMtp3Destination(1, 1, dest);
+}}}
+
+
+Once SCCP is configured and started, next step it to build TCAP layer
+
+=== Building TCAP ===
+There is no configuration to persist in case of TCAP.
+
+{{{
+		org.mobicents.protocols.ss7.tcap.api tcapStack = null;
+		this.tcapStack = new TCAPStackImpl(this.sccpStack.getSccpProvider(), SSN);
+		this.tcapStack.setDialogIdleTimeout(60000);
+		this.tcapStack.setInvokeTimeout(30000);
+		this.tcapStack.setMaxDialogs(2000);
+		this.tcapStack.start();
+}}}
+
+Configuring TCAP is probably very simple as config reamins same irrespective of whether its used on client side or server side. 
+
+=== Building MAP ===
+There is no configuration to persist in case of MAP; however MAP stack can take {{{TCAPProvider}}} from {{{TCAPStack}}} which is already configured for specific SSN as shown below
+{{{
+		this.mapStack = new MAPStackImpl(this.tcapStack.getProvider());
+}}}
+
+Or it can also directly take {{{SccpProvider}}} and pass SSN to MAP Stack as shown below. In this case {{{MAPStack}}} itself creates the {{{TCAPStack}}} and leverages {{{TCAPProvider}}} 
+{{{
+		this.mapStack = new MAPStackImpl(this.sccpStack.getSccpProvider(), SSN);
+}}}
+
+Before {{{MAPStack}}} can be started, the Application interested in particualr MAP Service should register it-self as listener and activate that service
+{{{
+		this.mapProvider = this.mapStack.getMAPProvider();
+
+		this.mapProvider.addMAPDialogListener(this);
+		this.mapProvider.getMAPServiceSupplementary().addMAPServiceListener(this);
+		this.mapProvider.getMAPServiceSupplementary().acivate();
+		this.mapStack.start();
+}}}
+
+Below is how the Application code looks like 
+{{{
+	public class Example extends MAPDialogListener, MAPServiceSupplementaryListener  {
+		//Implemet all MAPDialogListener methods here
+
+
+		//Implement all MAPServiceSupplementaryListener methods here
+	}
+}}}
 
 === Common code ===
 
