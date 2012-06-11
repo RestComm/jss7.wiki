@@ -1,6 +1,6 @@
 #summary Start jSS7 as standalone
 
-Below wiki exaplins how Mobicents jSS7 can be started as standalone Java Project without any dependency on JBoss, Mobicents JSLEE or any other container. It also gives some details of how jSS7 layers can be configured.
+Below wiki expalins how Mobicents jSS7 can be started as standalone Java Project without any dependency on JBoss, Mobicents JSLEE or any other container. It also gives some details of how jSS7 layers can be configured.
 
 === jSS7 configuration and startup ===
 
@@ -188,7 +188,7 @@ All above snippet of code refers to below defined constants
 }}}
 
 
-MAP load test {{{[http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Client.java Client.java]}}} and {{{[http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Server.java Server.java]}}} provides very good example on how to configure the jSS7 stack and use it as standalone java program.
+MAP load test [http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Client.java {{{Client.java}}}] and [http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Server.java {{{Server.java}}}] provides very good example on how to configure the jSS7 stack and use it as standalone java program.
 
 === Starting jSS7 ===
 
