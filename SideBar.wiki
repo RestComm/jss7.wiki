@@ -5,5 +5,6 @@
   * Wiki
     * [SCTPError UnsupportedOperationException on starting M3UA] 
     * [USSDTestingwithDialogicBoards USSD (MAP) Testing with Dialogic boards]  
+    * [StartSS7asStandalone Start jSS7 as standalone]  	
   * [Contribute How to Contribute]
   * [SS7Introduction SS7 Introduction]

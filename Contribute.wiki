@@ -1,4 +1,4 @@
-#summary Contribute to Mobicents SIP Servlets
+#summary Contribute to Mobicents jSS7
 
 = Contribute =
 
