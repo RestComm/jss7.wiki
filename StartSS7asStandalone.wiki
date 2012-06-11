@@ -188,7 +188,7 @@ All above snippet of code refers to below defined constants
 }}}
 
 
-MAP load test [http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Client.java {{{Client.java}}}] and [http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Server.java {{{Server.java}}}] provides very good example on how to configure the jSS7 stack and use it as standalone java program.
+MAP load test [http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Client.java Client.java] and [http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Server.java Server.java] provides very good example on how to configure the jSS7 stack and use it as standalone java program.
 
 === Starting jSS7 ===
 
