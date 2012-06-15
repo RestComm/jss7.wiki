@@ -1,11 +1,34 @@
 #summary Start jSS7 as standalone
 
-Below wiki expalins how Mobicents jSS7 can be started as standalone Java Project without any dependency on JBoss, Mobicents JSLEE or any other container. It also gives some details of how jSS7 layers can be configured.
+Below wiki explains how Mobicents jSS7 can be started as standalone Java Project without any dependency on JBoss, Mobicents JSLEE or any other container. It also gives some details of how jSS7 layers can be configured.
 
-=== jSS7 configuration and startup ===
+= Setting up the project =
 
-jSS7 is layers of SS7 protocols knitted together. The regular way of initializing jSS7 is to build each of the protocols, configure individually, start and tie together.
+Instead of the sophisticated application, you’ll get started with a “Hello World” example. That way, you can focus on the development process without getting distracted by jSS7 details. The example is based on Apache Maven 
+and should be installed on your development machine.
+ 
+Let’s set up the project directory first.
 
+== Creating the work directory ==
+
+Create a new directory on your system, in any location you like; \home\<user>\jss7example is a good choice if you work on linux where <user> is the user-name. We’ll refer to this directory as WORKDIR in future examples. 
+Create src/main/java subdirectories (following maven jar directory structure)
+
+{{{
+WORKDIR
+	+src
+	   +main
+	      +java
+}}}
+
+Note : Its assumed that you have basic understanding of Apache Maven
+
+In the “Hello World” application, we will send USSD messages and listen for incoming USSD messages.
+
+== Creating the Application ==
+
+The Client acts as Mobile Handset sending the short code to Server acting as USSD Gateway Server. Client and Server are simple Java program with {{{public static void main(String args[])}}} method to fire up the program. 
+Application using jSS7 stack should setup SS7 layers from lowest one SCTP to the top MAP  
 
 === Building SCTP ===
 
@@ -23,7 +46,8 @@ This is an example of a typical SCTP startup procedure, in one line of code, usi
 
 Wait-how did jSS7 know where the configuration file was located and which one to load?
 
-When {{{this.sctpManagement.start();}}} is called, jSS7 searches for a file named {{{Client_sctp.xml}}} in the directory path set by user by calling {{{this.sctpManagement.setPersistDir("<your directory path>")}}}. For example in case of linux you can pass something like {{{this.sctpManagement.setPersistDir("/home/abhayani/workarea/mobicents/git/jss7/master/map/load/client")}}}
+When {{{this.sctpManagement.start();}}} is called, jSS7 searches for a file named {{{Client_sctp.xml}}} in the directory path set by user by calling {{{this.sctpManagement.setPersistDir("<your directory path>")}}}. 
+For example in case of linux you can pass something like {{{this.sctpManagement.setPersistDir("/home/abhayani/workarea/mobicents/git/jss7/master/map/load/client")}}}
 
 If directory path is not set, Management searches for system property {{{sctp.persist.dir}}} to get the path for directory.
 
@@ -188,13 +212,47 @@ All above snippet of code refers to below defined constants
 }}}
 
 
-MAP load test [http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Client.java Client.java] and [http://code.google.com/p/jss7/source/browse/map/load/src/main/java/org/mobicents/protocols/ss7/map/load/Server.java Server.java] provides very good example on how to configure the jSS7 stack and use it as standalone java program.
+You can directly download the example from [http://code.google.com/p/jss7/source/browse?repo=examples#git%2Fussd here]
 
-=== Starting jSS7 ===
+Note : You need to have GIT installed on your development machine to clone to code
 
-Once you have completed development of your application, next thing is setting the classpath, compiling and starting application. 
+= Running and testing the application =
 
-Its simple to downalod the jSS7 binary from [Downloads Downloads] and set classpath pointing to mobicents-ss7-X.Y.Z/ss7/mobicents-ss7-service/lib. It has all the libraries needed to compile and start your application. 
+To run the application, you need to compile it first. 
 
-Don't forget to include your compiled Application class file in classpath before starting the Application.
- 
+Maven is a powerful build system for Java.
+
+== Compiling the project with maven ==
+
+You'll now add a pom.xml file as shown below
+
+{{{
+WORKDIR
+	+src
+	+pom.xml
+}}}
+
+The content of this file is shown [http://code.google.com/p/jss7/source/browse/ussd/pom.xml?repo=examples here]
+
+The libraries defined in {{{<dependencies>}}} are required for a typical SS7 project. Keep in mind that some of the libraries you’re seeing here may not be required for the 
+particular version of jSS7 you’re working with, which is likely a newer release than we used when writing this wiki. To make sure you have the right set of libraries, always check the 
+{{{mobicents-ss7-X.Y.Z/ss7/mobicents-ss7-service/lib/}}} in the jSS7 distribution package. This directory contains an up-to-date list of all required and optional libraries for jSS7. {{{X.Y.Z}}} is the binary version of 
+jSS7 distribution. Depending on which version of jSS7 you work with, the version of libraries also changes.
+
+Call {{{mvn clean install}}} from WORKDIR to compile the project. For first time, it will download all the dependencies from repository. Make sure you have access to internet at-least for first time.
+
+
+=== Start Server ===
+
+Call {{{mvn test -Pserver}}} to start the server. If everything is right you should see below message with any exceptions shown on console 
+
+{{{
+DEBUG org.mobicents.jss7.standalone.example.ussd.SctpServer  - [[[[[[[[[[    Started SctServer       ]]]]]]]]]]
+}}} 
+
+Observer the configuration files {{{Server_sctp.xml}}}, {{{Server_m3ua.xml}}}, {{{MapLoadServerSccpStack_sccprouter.xml}}}, {{{MapLoadServerSccpStack_sccpresource.xml}}} created in WORKDIR
+
+
+=== Start Client ===
+
+Call {{{mvn test -Pclient}}} to start the client. If everything is right you should see below message with any exceptions shown on console
