@@ -11,7 +11,7 @@ Let’s set up the project directory first.
 
 == Creating the work directory ==
 
-Create a new directory on your system, in any location you like; \home\<user>\jss7example is a good choice if you work on linux where <user> is the user-name. We’ll refer to this directory as WORKDIR in future examples. 
+Create a new directory on your system, in any location you like; {{{\home\<user>\jss7example}}} is a good choice if you work on linux where {{{<user>}}} is the user-name. We’ll refer to this directory as WORKDIR in future examples. 
 Create src/main/java subdirectories (following maven jar directory structure)
 
 {{{
