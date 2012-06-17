@@ -214,7 +214,7 @@ All above snippet of code refers to below defined constants
 
 You can directly download the example from [http://code.google.com/p/jss7/source/browse?repo=examples#git%2Fussd here]
 
-Note : You need to have GIT installed on your development machine to clone to code
+Note : You need to have GIT installed on your development machine to clone code
 
 = Running and testing the application =
 
@@ -244,10 +244,10 @@ Call {{{mvn clean install}}} from WORKDIR to compile the project. For first time
 
 === Start Server ===
 
-Call {{{mvn test -Pserver}}} to start the server. If everything is right you should see below message with any exceptions shown on console 
+Call {{{mvn test -Pserver}}} to start the server. If everything is right you should see below message without any exceptions shown on console 
 
 {{{
-DEBUG org.mobicents.jss7.standalone.example.ussd.SctpServer  - [[[[[[[[[[    Started SctServer       ]]]]]]]]]]
+DEBUG org.mobicents.jss7.standalone.example.ussd.SctpServer  - [[[[[[[[[[    Started SctpServer       ]]]]]]]]]]
 }}} 
 
 Observer the configuration files {{{Server_sctp.xml}}}, {{{Server_m3ua.xml}}}, {{{MapLoadServerSccpStack_sccprouter.xml}}}, {{{MapLoadServerSccpStack_sccpresource.xml}}} created in WORKDIR
@@ -255,4 +255,6 @@ Observer the configuration files {{{Server_sctp.xml}}}, {{{Server_m3ua.xml}}}, {
 
 === Start Client ===
 
-Call {{{mvn test -Pclient}}} to start the client. If everything is right you should see below message with any exceptions shown on console
+Call {{{mvn test -Pclient}}} to start the client. If everything is right you should see USSD messages getting exchanged.
+
+Its best to start the wireshark and capture the packets to analyze how SCTP, M3UA and MAP messages are getting exchanged.
