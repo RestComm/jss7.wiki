@@ -15,6 +15,7 @@ For *Commercial Support* please refer to our [http://telestax.com/services/ Tele
 The latest release of Mobicents SS7 is 2.0.0.FINAL and recommended one. Browse all files [https://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/ Mobicents jSS7 here]
 
 || *Name* || *Description* || *Size* || *Released* || *License* || *Download link* || *Notes* ||
+|| 2.0.0.CR2 || Candidate Release || 20.8MB || 2 May 2013 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.CR2/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.CR2/ Notes] ||
 || 2.0.0.CR1 || Candidate Release || 21.6MB || 27 March 2013 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.CR1/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.CR1/ Notes] ||
 || 2.0.0.BETA4 || Beta Release || 21.3MB || 13 January 2013 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.BETA4/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.BETA4/ Notes] ||
 || 2.0.0.BETA3 || Beta Release || 21.3MB || 20 November 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.BETA3/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.BETA3/ Notes] ||
@@ -22,7 +23,7 @@ The latest release of Mobicents SS7 is 2.0.0.FINAL and recommended one. Browse a
 || 2.0.0.BETA1 || Beta Release || 17.1MB || 7 June 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.BETA1/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.BETA1/ Notes] ||
 || 1.0.0.FINAL || Final Release || 13.3MB || 1 April 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.FINAL/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.FINAL/ Notes] ||
 || 1.0.0.CR4 || Candidate Release || 7.9MB || 25 March 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.CR4/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.CR4/ Notes] ||
-|| 1.0.0.CR3 || Candidate Release || 7.9MB || 1 Feb 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.CR3/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.CR3/ Notes] ||
+
 
 == Nightly Snapshot ==
 Nightly Snapshot can be downloaded from [https://mobicents.ci.cloudbees.com/job/Mobicents-jSS7-Release-2.x/ here]
