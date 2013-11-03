@@ -15,11 +15,9 @@ For *Commercial Support* please refer to our [http://telestax.com/services/ Tele
 The latest release of Mobicents SS7 is 2.0.0.FINAL and recommended one. Browse all files [https://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/ Mobicents jSS7 here]
 
 || *Name* || *Description* || *Size* || *Released* || *License* || *Download link* || *Notes* ||
-|| 2.0.0.FINAL || Final Release || 22.2MB || 20 Jun 2013 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.FINAL/ Download] || [http://www.telestax.com/proud-to-announce-mobicents-jss7-2-0-0-final/ Notes] ||
-|| 2.0.0.CR2 || Candidate Release || 20.8MB || 2 May 2013 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.CR2/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.CR2/ Notes] ||
-|| 2.0.0.CR1 || Candidate Release || 21.6MB || 27 March 2013 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.CR1/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/2.0.0.CR1/ Notes] ||
-|| 1.0.0.FINAL || Final Release || 13.3MB || 1 April 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.FINAL/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.FINAL/ Notes] ||
-|| 1.0.0.CR4 || Candidate Release || 7.9MB || 25 March 2012 || LGPL || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.CR4/ Download] || [http://sourceforge.net/projects/mobicents/files/Mobicents%20JSS7/1.0.0.CR4/ Notes] ||
+|| 2.1.0.FINAL || Final Release || 22.2MB || 03 Nov 2013 || AGPL || [https://code.google.com/p/jss7/source/browse/?name=release-2.1.0.FINAL Download] || [http://www.telestax.com/proud-to-announce-mobicents-jss7-2-0-0-final/ Notes] ||
+|| 2.0.0.FINAL || Final Release || 22.2MB || 20 Jun 2013 || AGPL || [https://code.google.com/p/jss7/source/browse/?name=release-2.0.0.FINAL Download] || [http://www.telestax.com/proud-to-announce-mobicents-jss7-2-0-0-final/ Notes] ||
+
 
 
 == Nightly Snapshot ==
