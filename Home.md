@@ -2,7 +2,7 @@ Mobicents provides a open source software solution implementing MTP2,3, ISUP, SC
 
 Below diagram explains protocols that are already implemented in jSS7, in progress and planed to be implemented
 
-http://wiki.jss7.googlecode.com/git/images/MobicentsjSS7Layers.jpg
+![](http://wiki.jss7.googlecode.com/git/images/MobicentsjSS7Layers.jpg)
 
 == Supported equipment ==
 
