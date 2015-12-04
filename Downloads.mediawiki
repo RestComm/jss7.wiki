@@ -16,4 +16,4 @@ The latest release of Mobicents SS7 is 2.1.0.FINAL and recommended one. Browse a
 
 
 == Nightly Snapshot ==
-Nightly Snapshot can be downloaded from [https://mobicents.ci.cloudbees.com/job/Mobicents-jSS7-Release CloudBees]
+Nightly Snapshot can be downloaded from [https://mobicents.ci.cloudbees.com/job/Mobicents-jSS7 CloudBees]
