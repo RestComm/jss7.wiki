@@ -14,12 +14,12 @@ Let’s set up the project directory first.
 Create a new directory on your system, in any location you like; {{{\home\<user>\jss7example}}} is a good choice if you work on linux where {{{<user>}}} is the user-name. We’ll refer to this directory as WORKDIR in future examples. 
 Create src/main/java subdirectories (following maven jar directory structure)
 
-{{{
+```
 WORKDIR
 	+src
 	   +main
 	      +java
-}}}
+```
 
 Note : Its assumed that you have basic understanding of Apache Maven
 
