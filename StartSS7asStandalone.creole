@@ -212,7 +212,7 @@ All above snippet of code refers to below defined constants
 }}}
 
 
-You can directly download the example from [http://code.google.com/p/jss7/source/browse?repo=examples#git%2Fussd here]
+You can directly download the example from [https://github.com/RestComm/jss7.examples/tree/master/ussd here]
 
 Note : You need to have GIT installed on your development machine to clone code
 
@@ -232,7 +232,7 @@ WORKDIR
 	+pom.xml
 }}}
 
-The content of this file is shown [http://code.google.com/p/jss7/source/browse/ussd/pom.xml?repo=examples here]
+The content of this file is shown [https://github.com/RestComm/jss7.examples/blob/master/ussd/pom.xml here]
 
 The libraries defined in {{{<dependencies>}}} are required for a typical SS7 project. Keep in mind that some of the libraries you’re seeing here may not be required for the 
 particular version of jSS7 you’re working with, which is likely a newer release than we used when writing this wiki. To make sure you have the right set of libraries, always check the 
