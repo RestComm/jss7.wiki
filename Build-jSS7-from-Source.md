@@ -8,3 +8,10 @@ Here is the list of commands you need to run for building Mobicents jSS7 from th
 6. Install the Sun JMX Tools Dependency in your local maven repository : `mvn install:install-file -DgroupId=com.sun.jdmk -DartifactId=jmxtools -Dversion=1.2.1 -Dpackaging=jar -Dfile=jmxtools-1.2.1.jar`
 7. Build jSS7 with maven : `mvn clean install -Dmaven.test.skip=true`
 8. Enjoy the best SS7 Open Source Stack out there ;) !
+
+Note:
+For deploying of binaries into a local JBOSS AS you need to configure a JBOSS_HOME environmental variable to a JBOSS folder and run following mvn commands:
+mvn clean install -Pdeploy-module-jboss5 -Dmaven.test.skip=true
+(for jboss 5.1 server)
+mvn clean install -Pdeploy-module-wildfly -Dmaven.test.skip=true
+(for wildfly 10 server)
