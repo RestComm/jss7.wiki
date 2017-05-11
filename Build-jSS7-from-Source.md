@@ -11,7 +11,7 @@ Here is the list of commands you need to run for building Mobicents jSS7 from th
 
 Note:
 For deploying of binaries into a local JBOSS AS you need to configure a JBOSS_HOME environmental variable to a JBOSS folder and run following mvn commands:
-1. mvn clean install -Pdeploy-module-jboss5 -Dmaven.test.skip=true
+1. `mvn clean install -Pdeploy-module-jboss5 -Dmaven.test.skip=true`
 (for jboss 5.1 server)
-2. mvn clean install -Pdeploy-module-wildfly -Dmaven.test.skip=true
+2. `mvn clean install -Pdeploy-module-wildfly -Dmaven.test.skip=true`
 (for wildfly 10 server)
